@@ -9,7 +9,7 @@ const currentDir = dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig(() => {
   return {
-    base: '/Portfolio/',
+    base: '/portfolio-/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
