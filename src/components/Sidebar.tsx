@@ -11,7 +11,7 @@ import {
 import { personalInfo } from '../data';
 
 const whatsappNumber = personalInfo.phone.replace(/\D/g, '');
-const profileImageSrc = '/images/profile.webp';
+const profileImageSrc = '/portfolio-/images/profile.webp';
 
 function openWhatsapp(message: string) {
   window.open(
